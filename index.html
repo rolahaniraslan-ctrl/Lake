@@ -1,0 +1,563 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Day We Felt Safe — Complete Story</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'golden-hour': '#CE7D3B',
+        'lake-night': '#143155',
+        'light-primary': '#6E2C12',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#8C4227',
+        'light-on-primary-container': '#FFBFAA',
+        'light-secondary': '#465F86',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B6D0FD',
+        'light-on-secondary-container': '#3F5980',
+        'light-tertiary': '#663200',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#884603',
+        'light-on-tertiary-container': '#FFC195',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#221A17',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#E6D7D2',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FBEAE6',
+        'light-surface-container-high': '#F5E5E0',
+        'light-surface-container-highest': '#EFDFDA',
+        'light-on-surface': '#221A17',
+        'light-surface-variant': '#F7DDD5',
+        'light-on-surface-variant': '#54433D',
+        'light-outline': '#87736C',
+        'light-outline-variant': '#DAC1BA',
+        'light-inverse-surface': '#382E2B',
+        'light-inverse-on-surface': '#FEEDE9',
+        'light-inverse-primary': '#FFB59C',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB59C',
+        'dark-on-primary': '#591C04',
+        'dark-primary-container': '#8C4227',
+        'dark-on-primary-container': '#FFBFAA',
+        'dark-secondary': '#AEC8F4',
+        'dark-on-secondary': '#143155',
+        'dark-secondary-container': '#2D476D',
+        'dark-on-secondary-container': '#9DB6E2',
+        'dark-tertiary': '#FFB782',
+        'dark-on-tertiary': '#4F2500',
+        'dark-tertiary-container': '#884603',
+        'dark-on-tertiary-container': '#FFC195',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#19120F',
+        'dark-on-background': '#EFDFDA',
+        'dark-surface': '#19120F',
+        'dark-surface-dim': '#19120F',
+        'dark-surface-bright': '#413734',
+        'dark-surface-container-lowest': '#140D0A',
+        'dark-surface-container-low': '#221A17',
+        'dark-surface-container': '#261E1B',
+        'dark-surface-container-high': '#312825',
+        'dark-surface-container-highest': '#3C3330',
+        'dark-on-surface': '#EFDFDA',
+        'dark-surface-variant': '#54433D',
+        'dark-on-surface-variant': '#DAC1BA',
+        'dark-outline': '#A28C85',
+        'dark-outline-variant': '#54433D',
+        'dark-inverse-surface': '#EFDFDA',
+        'dark-inverse-on-surface': '#382E2B',
+        'dark-inverse-primary': '#95492D',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Merriweather Sans"', 'sans-serif'],
+        'label': ['"Merriweather Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Merriweather+Sans:wght@400;500;600&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#cover" class="inline-flex items-center gap-gutter-sm text-light-on-surface">
+          <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+          <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">You &amp; Me<span class="hidden sm:inline"> · Ismailia</span></span>
+        </a>
+
+        <nav aria-label="Story sections" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#the-route" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">The Route</span>
+          </a>
+          <a href="#first-coffee" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">First Coffee</span>
+          </a>
+          <a href="#lake-night" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Lake Night</span>
+          </a>
+          <a href="#forever" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Forever</span>
+          </a>
+        </nav>
+
+        <a href="#the-letter" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded-full bg-light-surface-container-high text-light-on-surface border border-light-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-variant focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+          <span data-design-text-token="label-sm">The Letter</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-section py-gutter-xl md:py-section">
+
+      <!-- SCENE 1: Interactive Cover with First Scrapbook Photo -->
+      <section id="cover" class="max-w-5xl mx-auto w-full px-page-margin flex flex-col items-center text-center gap-gutter-lg">
+        <div class="flex flex-col items-center gap-gutter-sm max-w-2xl">
+          <!-- COMPONENT: chip-with-icon -->
+          <span data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm px-gutter-md py-2 rounded-full bg-light-surface-container-low text-light-primary border border-light-outline-variant font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">location_on</span>
+            <span data-design-text-token="label-sm">10th of Ramadan → Lake Timsah, Ismailia</span>
+          </span>
+
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">The Day We Felt Safe</h1>
+
+          <!-- COMPONENT: typography-body -->
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Tap any moment on our photo to jump straight there, or scroll down to relive the whole day from our first coffee to our last.</p>
+        </div>
+
+        <div class="w-full max-w-xl rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-lg">
+          <div class="relative w-full overflow-hidden rounded-lg bg-light-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAcATGegcyLK--N6rsiEZrus_eipAtXJ_YZJMb4snBqVXAYk1vE8wQbgVPCR469vfStfcs1XHsW7tIE2Sf6KRnRjTAmChpnq4Bl07uEr-WCAPzLEyymuPXHgM7hjSrsPGAqbpXQUHw0_xRtqi9eQW-rAyoMS6yUtpHNSsAjN7udEy13F082V68DUVsjBsvk6K9AyCu0ZytKOPxJ-9PUNTCPPL7sh_JJ9xacwgoM-pZgm0VztQKrnl5WSxA" alt="Our Ismailia coffee day scrapbook collage: on our way to Ismailia, you and me in the car, Hag Arafa coffee, and Tolip Hotel by the lake" class="w-full h-auto object-cover block">
+
+            <a href="#the-route" class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant shadow-md font-label text-label-sm transition-transform duration-state-change ease-state-change hover:scale-105">
+              <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">directions_car</span>
+              <span data-design-text-token="label-sm">The Drive</span>
+            </a>
+
+            <a href="#first-coffee" class="absolute bottom-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary shadow-md font-label text-label-sm transition-transform duration-state-change ease-state-change hover:scale-105">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">local_cafe</span>
+              <span data-design-text-token="label-sm">First Coffee</span>
+            </a>
+
+            <a href="#lake-night" class="absolute bottom-3 right-3 inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-lake-night text-light-on-primary border border-dark-outline-variant shadow-md font-label text-label-sm transition-transform duration-state-change ease-state-change hover:scale-105">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">water</span>
+              <span data-design-text-token="label-sm">By the Lake</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-gutter-md">
+          <!-- COMPONENT: button-primary -->
+          <a href="#the-route" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span data-design-text-token="label-lg">Enter Our Story</span>
+          </a>
+
+          <!-- COMPONENT: button-secondary -->
+          <a href="#forever" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-surface-container-high text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-variant focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+            <span data-design-text-token="label-lg">My Forever Promise</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- SCENE 2: The Route -->
+      <section id="the-route" class="max-w-6xl mx-auto w-full px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">CHAPTER I · THE ROUTE</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">From station coffee to the lakefront</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Every stop along the way felt like a quiet chapter written just for the two of us.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 items-stretch gap-gutter-lg">
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-sm">
+              <div class="w-10 h-10 rounded-full bg-light-surface-container-high flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_cafe</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Coffee at the station</h3>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Hag Arafa · 10th of Ramadan</p>
+            </header>
+            <div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Two paper cups of instant bliss held side by side in the car before the morning had even woken up.</p>
+            </div>
+          </article>
+
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-sm">
+              <div class="w-10 h-10 rounded-full bg-light-surface-container-high flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">directions_car</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Golden hour on the road</h3>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">Ismailia · 500 m</p>
+            </header>
+            <div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Palm trees, warm sky, and looking over at you smiling beside me—wishing the highway would stretch a little longer.</p>
+            </div>
+          </article>
+
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-sm">
+              <div class="w-10 h-10 rounded-full bg-light-surface-container-high flex items-center justify-center text-light-secondary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">water</span>
+              </div>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">One last cup by the lake</h3>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">Tolip Hotel · Lake Timsah</p>
+            </header>
+            <div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Night lights shimmering across the water in Ismailia while we held two warm cups and let the quiet settle in.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SCENE 3: First Coffee & Honest Conversation (Cartoon) -->
+      <section id="first-coffee" class="max-w-6xl mx-auto w-full px-page-margin">
+        <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-lg md:p-gutter-xl shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex justify-center lg:justify-start">
+            <figure class="w-full max-w-sm rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-md flex flex-col gap-gutter-sm">
+              <div class="w-full overflow-hidden rounded-md bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBdtAmSnu4SHtZN8R9WeeaWfwcCcZfrRaDuXG6Ii3kC-BhkbgNs0GT0Ysdaz6kHwFU95DwZFVkmguz6namWcJenfiLOw0FV_Ry5G9Z149Jdwpcc8ytsvN7Ekq3wgpxo2FQK3pAQWC8gkPSjgMb55LZE8w2BCU_jIgb7cB6C__QF46CwySbTdvAs4T2Gt6DvkIJthxb3VUxZIgKNjG753Q97jatiS1w8rfkBJxI7u84DMtjyp5QWUK49mlC-lQRhNJY" alt="Cute cartoon illustration of two hands holding Haj Arafa Instant Bliss coffee cups inside the car with warm morning sunlight, steam, and tiny hearts" class="w-full h-auto object-cover">
+              </div>
+              <figcaption class="flex items-center justify-between gap-gutter-sm px-gutter-xs">
+                <span data-design-text-token="title-lg" class="font-title italic text-title-lg text-light-on-surface">Our first coffee</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">HAG ARAFA</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-md">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">CHAPTER II · FIRST COFFEE &amp; HONESTY</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Talking honestly about what we&#39;re afraid of</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">This was the very first coffee we had together—sitting in the car, putting our guards down, and talking honestly about the things we were afraid of. Before we ever reached the lake, you had already made me feel safe.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCENE 4: The Laughs & The Hugs by the Lake (Cartoon + Interactive Tabs) -->
+      <section id="lake-night" class="max-w-6xl mx-auto w-full px-page-margin flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-md">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">CHAPTER III · LAKE TIMSAH AT NIGHT</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">The Laughs &amp; The Hugs by the Lake</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Holding our last cup of coffee in front of the water, there was the sound of your laugh over the lake and the hugs that made the whole night feel effortless.</p>
+          </div>
+
+          <div class="lg:col-span-5 flex justify-center lg:justify-end">
+            <figure class="w-full max-w-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-md flex flex-col gap-gutter-sm">
+              <div class="w-full overflow-hidden rounded-md bg-lake-night">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCoXamleLyGfG2ciHGCHHxWIn2fDTWoqANpqcbt2CB3GPW8rugoLD5X_l4prgngdXyuJFq-9rLC5vmuWLIhgKvTGWcXJBrK-BkKwFZDRQot-DuUurGTJcHCJxlztUpk_3o3yaloQR2FnQ2VsXFmiLPbbBryrIkMCBAP1TGMjYoD_bqXmLk_I6MLLNrHTC1eTwQ3QYzW89GBhJMmpg2P0o4cBmdTlbZDpXqFYO-FWBxWF_-Kb0hm2K4fiLtADg" alt="Cute cartoon illustration of two hands holding two white Tolip coffee cups with warm steam and golden sparkles in front of Lake Timsah at night" class="w-full h-auto object-cover">
+              </div>
+              <figcaption class="flex items-center justify-between gap-gutter-sm px-gutter-xs">
+                <span data-design-text-token="title-lg" class="font-title italic text-title-lg text-light-on-surface">One last cup</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary">ISMAILIA</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="rounded-xl bg-lake-night text-light-on-primary p-gutter-lg md:p-gutter-xl shadow-lg flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary uppercase">LAKEFRONT CONVERSATION</span>
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary text-balance">Moments from that bench in front of the water</h3>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Lake conversation moments">
+            <button type="button" role="tab" aria-selected="true" id="tab-laughs" onclick="selectLakeMoment(&#39;laughs&#39;)" class="px-gutter-md py-2 rounded-full bg-dark-secondary text-dark-on-secondary font-label text-label-sm transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">The laughs</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" id="tab-hugs" onclick="selectLakeMoment(&#39;hugs&#39;)" class="px-gutter-md py-2 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">The hugs</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" id="tab-coffee" onclick="selectLakeMoment(&#39;coffee&#39;)" class="px-gutter-md py-2 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">One last cup</span>
+            </button>
+          </div>
+
+          <div class="bg-dark-surface-container-low rounded-lg p-gutter-lg border border-dark-outline-variant">
+            <div id="moment-laughs" role="tabpanel" aria-labelledby="tab-laughs" class="flex flex-col gap-gutter-sm">
+              <p data-design-text-token="title-lg" class="font-title italic text-title-lg text-dark-on-background">&#34;Halfway through our coffee, one look turned into the kind of laugh where neither of us could catch our breath.&#34;</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant max-w-prose">The night air felt light and easy right there. Hearing you laugh beside the lake made the whole city feel like it belonged only to us.</p>
+            </div>
+
+            <div id="moment-hugs" role="tabpanel" aria-labelledby="tab-hugs" class="hidden flex-col gap-gutter-sm">
+              <p data-design-text-token="title-lg" class="font-title italic text-title-lg text-dark-on-background">&#34;When we hugged in front of the water, it wasn&#39;t a rushed goodbye—it was the kind of hug that lets you exhale.&#34;</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant max-w-prose">Holding you close while the lights reflected off Lake Timsah felt like the quietest, warmest kind of home.</p>
+            </div>
+
+            <div id="moment-coffee" role="tabpanel" aria-labelledby="tab-coffee" class="hidden flex-col gap-gutter-sm">
+              <p data-design-text-token="title-lg" class="font-title italic text-title-lg text-dark-on-background">&#34;Two warm Tolip cups against the night air, stretching out the last minutes before the drive home.&#34;</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant max-w-prose">Neither of us wanted the night to end, so we held onto that last cup of coffee as long as we could.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCENE 5: The Love Letter (Heart, Brain, First Time) -->
+      <section id="the-letter" class="max-w-6xl mx-auto w-full px-page-margin">
+        <article class="max-w-3xl mx-auto rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl shadow-md flex flex-col gap-gutter-lg">
+          <header class="flex flex-col gap-gutter-sm border-b border-light-outline-variant pb-gutter-md">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">CHAPTER IV · WHAT I WANT TO TELL YOU</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">I love you with my heart, and with my brain</h2>
+          </header>
+
+          <div class="flex flex-col gap-gutter-md">
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+              I love you with my <strong class="font-label text-light-primary">heart</strong>—in the sudden warmth when you laugh beside me in the car, in the comfort of holding two cups of coffee together, and in the way your presence makes every place feel softer.
+            </p>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+              And I love you with my <strong class="font-label text-light-secondary">brain</strong>—in every thoughtful choice, every honest conversation about what we are afraid of, and the quiet, clear-eyed certainty that you are the person I want to understand and stand beside.
+            </p>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+              Most of all, I love you <strong class="font-label text-light-primary">like it&#39;s the first time, every single time I see you</strong>. No matter how many mornings we start at the station or how many nights we end by the lake, seeing you still feels brand new.
+            </p>
+          </div>
+
+          <footer class="pt-gutter-md border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+            <button type="button" onclick="cycleLetterFeeling()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-surface-container-high text-light-on-surface border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-variant">
+              <span class="material-symbols-outlined text-body-lg text-light-primary" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">auto_awesome</span>
+              <span data-design-text-token="label-lg">Remind me how I feel</span>
+            </button>
+
+            <span id="feeling-badge" data-design-text-token="title-lg" class="font-title italic text-title-lg text-light-primary text-balance">
+              Like the first time, every time I see you.
+            </span>
+          </footer>
+        </article>
+      </section>
+
+      <!-- SCENE 6: Forever Promise & Last Love Interactive Finale -->
+      <section id="forever" class="max-w-6xl mx-auto w-full px-page-margin flex flex-col gap-gutter-xl">
+        <div class="rounded-xl bg-light-surface-container border border-light-outline-variant p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary uppercase">CHAPTER V · WHATEVER HAPPENS</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">You are my last love, even if you weren&#39;t my first</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Tap any moment below whenever you want a reminder of why I will love you forever, no matter what comes our way.</p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="tablist" aria-label="Forever promises">
+            <button type="button" role="tab" aria-selected="true" id="vow-tab-heavy" onclick="selectVow(&#39;heavy&#39;)" class="px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">When days get heavy</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" id="vow-tab-afraid" onclick="selectVow(&#39;afraid&#39;)" class="px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-variant">
+              <span data-design-text-token="label-sm">When we are afraid</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" id="vow-tab-years" onclick="selectVow(&#39;years&#39;)" class="px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-variant">
+              <span data-design-text-token="label-sm">When years pass</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" id="vow-tab-last" onclick="selectVow(&#39;last&#39;)" class="px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-variant">
+              <span data-design-text-token="label-sm">Why you are my last love</span>
+            </button>
+          </div>
+
+          <div class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+            <p id="vow-quote" data-design-text-token="title-lg" class="font-title italic text-title-lg text-light-on-surface text-pretty">
+              &#34;Even when life feels loud or exhausting, I am not walking away. I will sit beside you the way we sat by the lake—holding your hand until the storm passes.&#34;
+            </p>
+            <p id="vow-sub" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+              Loving you is not just for the easy days; it is my steady choice for every hard one too.
+            </p>
+          </div>
+        </div>
+
+        <div class="rounded-xl bg-lake-night text-light-on-primary p-gutter-lg md:p-gutter-xl shadow-lg flex flex-col items-center text-center gap-gutter-lg">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary uppercase">FOREVER YOURS</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary text-balance max-w-2xl">With my heart, with my brain, and for the rest of my life</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-background max-w-prose text-pretty">You weren&#39;t my first chapter, and that is exactly why I am so sure: you are the person I waited for, my safest place, and my last love—forever, whatever happens.</p>
+
+          <div class="w-full max-w-xl rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg flex flex-col items-center gap-gutter-sm">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary uppercase">A NOTE FOR YOU RIGHT NOW</span>
+            <p id="dynamic-love-note" data-design-text-token="title-lg" class="font-title italic text-title-lg text-dark-on-background text-balance">
+              &#34;Every time I see you, my heart still skips like it&#39;s the very first time.&#34;
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-gutter-sm">
+            <!-- COMPONENT: button-with-icon -->
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="nextLoveNote()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+              <span data-design-text-token="label-lg">Show me another reason</span>
+            </button>
+
+            <a href="#cover" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-bright">
+              <span data-design-text-token="label-lg">Back to top</span>
+            </a>
+          </div>
+
+          <p id="love-counter" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-dark-secondary">
+            PROMISE 1 OF 5 · ALWAYS YOURS ♥
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Started with coffee at the station · Ended in front of Lake Timsah, Ismailia</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">THE DAY WE FELT SAFE ♥</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function selectLakeMoment(key) {
+      var keys = ['laughs', 'hugs', 'coffee'];
+      for (var i = 0; i < keys.length; i++) {
+        var k = keys[i];
+        var panel = document.getElementById('moment-' + k);
+        var tab = document.getElementById('tab-' + k);
+        if (k === key) {
+          panel.classList.remove('hidden');
+          panel.classList.add('flex');
+          tab.setAttribute('aria-selected', 'true');
+          tab.className = 'px-gutter-md py-2 rounded-full bg-dark-secondary text-dark-on-secondary font-label text-label-sm transition-colors duration-state-change ease-state-change';
+        } else {
+          panel.classList.add('hidden');
+          panel.classList.remove('flex');
+          tab.setAttribute('aria-selected', 'false');
+          tab.className = 'px-gutter-md py-2 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change';
+        }
+      }
+    }
+
+    var feelings = [
+      'Like the first time, every time I see you.',
+      'With my heart — in every warm, quiet moment.',
+      'With my brain — choosing you with complete clarity.'
+    ];
+    var feelingIdx = 0;
+    function cycleLetterFeeling() {
+      feelingIdx = (feelingIdx + 1) % feelings.length;
+      document.getElementById('feeling-badge').textContent = feelings[feelingIdx];
+    }
+
+    var vows = {
+      heavy: {
+        quote: '"Even when life feels loud or exhausting, I am not walking away. I will sit beside you the way we sat by the lake—holding your hand until the storm passes."',
+        sub: 'Loving you is not just for the easy days; it is my steady choice for every hard one too.'
+      },
+      afraid: {
+        quote: '"Remember our first coffee at the station? Whatever we are afraid of next, we face it together. You never have to carry a single worry alone again."',
+        sub: 'You made honesty feel safe, and I will protect that safety between us forever.'
+      },
+      years: {
+        quote: '"Even when we have shared a thousand coffees after Ismailia, I will still look at you like it is the very first time—with my heart and with my brain."',
+        sub: 'Time will only deepen how much I admire you, never dull the spark.'
+      },
+      last: {
+        quote: '"You were not my first, and that is why I know with complete certainty: you are my last love, my home, and the only person I want every tomorrow with."',
+        sub: 'Everything before you was just leading me to the day we felt safe.'
+      }
+    };
+
+    function selectVow(key) {
+      var keys = ['heavy', 'afraid', 'years', 'last'];
+      for (var i = 0; i < keys.length; i++) {
+        var k = keys[i];
+        var tab = document.getElementById('vow-tab-' + k);
+        if (k === key) {
+          tab.setAttribute('aria-selected', 'true');
+          tab.className = 'px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change';
+        } else {
+          tab.setAttribute('aria-selected', 'false');
+          tab.className = 'px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-variant';
+        }
+      }
+      document.getElementById('vow-quote').textContent = vows[key].quote;
+      document.getElementById('vow-sub').textContent = vows[key].sub;
+    }
+
+    var loveNotes = [
+      '"Every time I see you, my heart still skips like it is the very first time."',
+      '"You are not my first love—you are my last love, and that means forever."',
+      '"I love you with my heart in every laugh, and with my brain in every choice."',
+      '"Whatever happens, my hand is staying in yours—from station coffee to every year ahead."',
+      '"In a whole world of noise, you are the only place where I feel completely safe."'
+    ];
+    var noteIdx = 0;
+
+    function nextLoveNote() {
+      noteIdx = (noteIdx + 1) % loveNotes.length;
+      document.getElementById('dynamic-love-note').textContent = loveNotes[noteIdx];
+      document.getElementById('love-counter').textContent = 'PROMISE ' + (noteIdx + 1) + ' OF ' + loveNotes.length + ' · ALWAYS YOURS ♥';
+    }
+  </script>
+
+
+</body></html>
